@@ -113,8 +113,10 @@ https://www.youtube.com/watch?v=Dn_BUIVdAPg
 
 From this prototype playtesting, I realized the importance of a clear game interface and the aesthetics aspects of the game objects. It does not only make the game more appealing but also gives the player a clearer introduction to what to do for the game. Moreover, the user interface elements should be at the right place and in an appropriate scale. 
 
-In terms of the satisfaction factors, elements like impact animation on the weapon, feedback from the enemy objects, shooting sound, bullet shell dropping sound are essential to make players feel satisfying. Moreover, the common feature of these elements is that they simulate real-life experiences, and therefore provide the player an immersed gameplay.
+In terms of the satisfaction factors, elements like impact animation on the weapon, feedback from the enemy objects, shooting sound, bullet shell dropping sound are essential to make players feel satisfying. The common feature of these elements is that they simulate real-life experiences, and therefore provide the player an immersed gameplay.
 
-I also found that the players tend to focus on the unexpected stuff in the game, and satisfaction in gameplay does not solely come from destroying stuff.
 
+I also found that the players tend to focus on the unexpected stuff in the game, and satisfaction in gameplay does not solely come from destroying stuff. The core is to make a game experience that is unique and realistic.
+
+<br>
 
