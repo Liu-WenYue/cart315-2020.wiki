@@ -1,0 +1,1 @@
+[Prototype_1:Design_Journal](https://github.com/Liu-WenYue/cart315-2020/wiki/Prototype-1:-Design-Journal)
