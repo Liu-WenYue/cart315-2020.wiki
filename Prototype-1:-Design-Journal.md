@@ -8,12 +8,14 @@
 
 -UI image element
 
+<br>
 
 ## Functions that I wanted to have in this prototype (but was not able to include):
 -Drop and pick up weapons from the ground.
 
 -Have enemies come to the player to increase the tension of the game.
 
+<br>
 
 ## Reference code and tutorial URL:
 
@@ -21,7 +23,7 @@ https://www.youtube.com/watch?v=THnivyG0Mvo&list=LLG1Exj-Eaips5XzVwyeYJdw&index=
 
 https://www.youtube.com/watch?v=Dn_BUIVdAPg
 
-
+<br>
 
 ## Design questions:
 
@@ -41,9 +43,7 @@ https://www.youtube.com/watch?v=Dn_BUIVdAPg
 
 -Feedback from the enemy game objects
 
-
-
-
+<br>
 
 ## Survey questions for playtesters:
 
@@ -57,7 +57,7 @@ https://www.youtube.com/watch?v=Dn_BUIVdAPg
 
 5. Was there anything you wanted to do that the game wouldn't let you do?
 
-
+<br>
 
 ## Notes from playtesting:
 
@@ -65,8 +65,9 @@ https://www.youtube.com/watch?v=Dn_BUIVdAPg
 
 -Have game information shown on the screen, like Health Point of the boxes and gun status. 
 
--The aiming cross is a bit too big and distracting, it will be better to remove the outer circle.
+-The aiming cross is a bit too big and distracting, it would be better to remove the outer circle.
 
+<br>
 
 **Visual:**
 
@@ -74,28 +75,29 @@ https://www.youtube.com/watch?v=Dn_BUIVdAPg
 
 -Have the opacity of the box changes with the health of the box.
 
--The skybox and the lighting suggest the background of the game.
-
+<br>
 
 **Weapon:**
 
--A lot of the playtesters preferred the pistol (the one with “firefly” flashlight), they liked it because it has unexpected output as the players thought.
+-A lot of the playtesters preferred the pistol (the one with “firefly” flashlight), they liked it because it has unexpected output.
 
 -Although the pistol does not provide players with a satisfying feeling for shooting, it is visually satisfying to look at. 
 
--The “firefly" flashlight effect can be a core game experience where it can be used for other interactions.
+-The “firefly" flashlight effect can be a core game experience that it can be used for other interactions.
 
--A visual bullet or trail of lines will make the shooting more clear. 
+-A visual bullet or trail of lines would make the shooting experience clearer. 
 
 -Impact animation, feedback from the weapon and enemy objects, audio effects, weapon damage (actual amount) are the factors that are the most mentioned factors to affect the satisfaction of the shooting experience.
 
+<br>
 
 **Environment:**
 
--It will be better to have the ability to add objects using keys to protect players from falling (dead end), and it also adds more playing spaces.
+-It would be better to have the ability to add objects using keys to protect players from falling (dead end), and it also adds more playing spaces.
 
--Increase the gaps between the floating platforms, so that the player is not stuck inside and they can fall down in between the platforms.
+-Increase the gaps between the floating platforms, so that the player would not be stuck and there would be a chance for the player to fall down in between the platforms.
 
+<br>
 
 **Suggestions on further development:**
 
@@ -105,7 +107,14 @@ https://www.youtube.com/watch?v=Dn_BUIVdAPg
 
 -The maze environment will also be suitable for this prototype.
 
+<br>
 
-## Reflection on result of playtesting:
+## Reflection on the result of playtesting:
+
+From this prototype playtesting, I realized the importance of a clear game interface and the aesthetics aspects of the game objects. It does not only make the game more appealing but also gives the player a clearer introduction on what to do for the game. Moreover, the user interface elements should be at the right place and in an appropriate scale. 
+
+In terms of the satisfaction factors, elements like impact animation on the weapon, feedback from the enemy objects, shooting sound, bullet shell dropping sound are essential to make players enjoy the game experience more. The common feature of these elements is that they make the gameplay simulates real-life experiences, and therefore provide the player a more immersed gameplay.
+
+Core game experience, the players tend to focus on the unexpected stuff in the game.
 
 
