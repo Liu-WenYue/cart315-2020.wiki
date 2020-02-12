@@ -25,6 +25,20 @@ https://www.youtube.com/watch?v=Dn_BUIVdAPg
 
 <br>
 
+## Free Assets Used:
+
+Weapon Pack: Stylized by JY Studio
+
+https://assetstore.unity.com/packages/3d/props/weapons/weapons-pack-stylized-145575
+
+<br>
+
+Weapon Master-SciFi Weapon.1 Lite by xiaolianhuastudio
+
+https://assetstore.unity.com/packages/3d/props/weapons/weapon-master-scifi-weapon-1-lite-134423
+
+<br>
+
 ## Design questions:
 
 **How heavily do the special effects affect players' game experience?**
