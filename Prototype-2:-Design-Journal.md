@@ -1,11 +1,24 @@
 ## Experiments did in Prototype 2:
 
--UI image element
+-Moving(flying) mechanism
+
+-Rotation animation
+
+-Health bar
+
+-UI image and text elements 
+
 
 <br>
 
 ## Functions that I wanted to have in this prototype (but was not able to include):
--
+
+-The smoothness and coherence of animation.
+
+-Healing is not working properly. 
+
+-To have the player lost health point as time passes.
+
 
 <br>
 
@@ -13,27 +26,29 @@
 
 https://www.youtube.com/watch?v=LD9ArY0p1Z0 
 
-
+https://www.youtube.com/watch?v=9W0xLonwbLo
 
 <br>
 
 ## Design questions:
 
-**How important it is to have a guiding element in the game interface?**
+**1. Does it affect players' game experience if there are too many controls?**
 
+**2. How much does color and visual elements outline the theme of the game?**
 
 
 <br>
 
 ## Survey questions for playtesters:
 
-1. What was your favorite    in this prototype?
+1. What was your favorite part of this prototype?
 
-2. What was your least favorite    in this prototype?
+2. What was your least favorite part of this prototype?
 
-3. What are the factors that you think are important to feel satisfied during the shooting experience?
+3. What is maximum number of controls that you think a game can have?
 
 4. Was there anything you wanted to do that the game wouldn't let you do?
+
 
 <br>
 
