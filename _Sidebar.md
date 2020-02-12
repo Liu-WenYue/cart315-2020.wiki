@@ -1,1 +1,0 @@
-# [Prototype 2: Design Journal](https://github.com/Liu-WenYue/cart315-2020/wiki/Prototype-2:-Design-Journal)
