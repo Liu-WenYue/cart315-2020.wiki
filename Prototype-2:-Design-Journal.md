@@ -70,7 +70,7 @@ https://www.youtube.com/watch?v=9W0xLonwbLo
 
 2. What was your least favorite part of this prototype?
 
-3. What is maximum number of controls that you think a game can have?
+3. What is the maximum number of controls that you think a game can have?
 
 4. Was there anything you wanted to do that the game wouldn't let you do?
 
@@ -79,10 +79,51 @@ https://www.youtube.com/watch?v=9W0xLonwbLo
 
 ## Notes from playtesting:
 
+**Controls**
+
+-Maybe the moving keys (WASD) and the rotations key (OP) can combine together. The rotate animation may act as counterreaction of the plane, and it may eliminate the floating feeling.
+
+-Expected to have more features on the O and P controls, maybe it will changes the speed of the plane or the angle of the plane (like a slow rotate on the plane).
+
+-Although there is some turbulence on the plane all the time to give more 
+
+<br>
+
+**Environment Elements**
+
+-Expected to have some interaction on the platform (maybe the player is able to land on the platform).
+
+-Maybe the player can land on the last platform when they win.
+
+-The scene should have some ground elements to contrast the player’s movement (Darker ground and maybe some river).
+
+-Maybe a 2D ground may also work in this prototype (Parallax effect).
+
+-Playtesters need reference objects to tell that is it flying.
+
+-It will be cool to include some designed obstacles, where the players have to go through a ring or mountain.
+
+<br>
+
+**Bird Elements**
+
+-The visual cue is confusing as the rainbow bird usually gives the player a positive element. 
+
+-The rotation animation on the bird elements makes it looks like a pick-up element, so it may be better to have a different kind of animation, or maybe we can have a coming in animation to make the scene more alive.
+
+<br>
+
+**Unexpected problems happened during playtesting:**
+
+-The health point was at the wrong place when game window is maximized (the problem was fixing after the first round of playtesting by changing the pivot point and the position of the text UI).
+
 
 <br>
 
 ## Reflection on the result of playtesting:
+
+All playtesters gave positive comments on the visual elements, lighting, and the overall look. I think the color and the visuals really defined the theme of this game prototype.
+
 
 
 <br>
