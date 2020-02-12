@@ -22,6 +22,31 @@
 
 <br>
 
+## Free Assets used:
+
+-3D Birds Prototype Pack by Kostyantyn Grygoryev
+
+https://assetstore.unity.com/packages/3d/props/3d-birds-prototype-pack-150502
+
+<br>
+-FREE Skybox Extended Shader by BOXOPHOBIC
+
+https://assetstore.unity.com/packages/vfx/shaders/free-skybox-extended-shader-107400
+
+<br>
+-Low Poly Ground by Juanktigre
+
+https://assetstore.unity.com/packages/3d/environments/landscapes/low-poly-ground-61071
+
+<br>
+-Rusty plane by Not the same Production
+
+https://assetstore.unity.com/packages/3d/vehicles/air/rusty-plane-161892
+
+
+<br>
+
+
 ## Reference code and tutorial URL:
 
 https://www.youtube.com/watch?v=LD9ArY0p1Z0 
