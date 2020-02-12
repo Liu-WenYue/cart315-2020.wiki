@@ -122,8 +122,13 @@ https://www.youtube.com/watch?v=9W0xLonwbLo
 
 ## Reflection on the result of playtesting:
 
-All playtesters gave positive comments on the visual elements, lighting, and the overall look. I think the color and the visuals really defined the theme of this game prototype.
+All playtesters gave positive comments on the visual elements, lighting, and the overall look. I think the color and the visuals really defined the theme and feel of a game prototype. 
 
+
+I realized that we should reduce the number of controls, or to maximize the uniqueness and ability of each control. The player is confused when the control features are not clear to them when they first play the game. 
+
+
+The visual elements are very important for an immersive game experience. Players rely on the visual cues in the scene to anticipate their next action. The health bar is an example of a good visual element as it made the status of the player very clear. However, if the cues are misleading and confusing, it may frustrate the player, and therefore affect the game experience negatively. For example, the rotation animation on the bird elements confused the player as they thought it is an element that is designed to be picked up by the player. 
 
 
 <br>
