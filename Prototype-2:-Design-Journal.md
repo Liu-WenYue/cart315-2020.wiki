@@ -6,6 +6,8 @@
 
 -Health bar
 
+-Health lose and gain on collisions
+
 -UI image and text elements 
 
 
